@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#decorative_winter:branches"
+  ],
+  "result": {
+    "id": "minecraft:stick"
+  }
+}

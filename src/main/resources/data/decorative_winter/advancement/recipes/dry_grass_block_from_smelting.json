@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "decorative_winter:dry_grass_block_from_smelting"
+    ]
+  },
+  "criteria": {
+    "has_grass_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:grass_block"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "decorative_winter:dry_grass_block_from_smelting"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_grass_block",
+      "has_the_recipe"
+    ]
+  ]
+}

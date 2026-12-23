@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "decorative_winter:snowy_warped_palisade",
+      "required": false
+    },
+    {
+      "id": "decorative_winter:snowy_crimson_palisade",
+      "required": false
+    }
+  ]
+}

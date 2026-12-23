@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "decorative_winter:snowy_spruce_palisade",
+      "required": false
+    },
+    {
+      "id": "decorative_winter:snowy_acacia_palisade",
+      "required": false
+    },
+    {
+      "id": "decorative_winter:snowy_dark_oak_palisade",
+      "required": false
+    },
+    {
+      "id": "decorative_winter:snowy_birch_palisade",
+      "required": false
+    },
+    {
+      "id": "decorative_winter:snowy_jungle_palisade",
+      "required": false
+    },
+    {
+      "id": "decorative_winter:snowy_oak_palisade",
+      "required": false
+    }
+  ]
+}

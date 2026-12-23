@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "decorative_winter:fluid_snow",
+      "required": false
+    },
+    {
+      "id": "decorative_winter:flowing_snow",
+      "required": false
+    }
+  ]
+}

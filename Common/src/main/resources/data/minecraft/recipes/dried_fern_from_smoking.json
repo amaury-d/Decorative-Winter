@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:smoking",
-  "ingredient": {
-    "item": "minecraft:fern"
-  },
-  "result": "decorative_winter:dry_fern",
-  "experience": 0.1,
-  "cookingtime": 100
-}

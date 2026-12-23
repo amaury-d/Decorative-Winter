@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "decorative_winter:dried_grass_from_smoking"
+    ]
+  },
+  "criteria": {
+    "has_grass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:short_grass"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "decorative_winter:dried_grass_from_smoking"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_grass",
+      "has_the_recipe"
+    ]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": "minecraft:large_fern",
+  "result": {
+    "id": "decorative_winter:dry_large_fern"
+  },
+  "experience": 0.1,
+  "cookingtime": 100
+}

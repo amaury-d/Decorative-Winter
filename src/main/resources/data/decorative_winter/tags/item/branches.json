@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "decorative_winter:thin_branch",
+      "required": false
+    },
+    {
+      "id": "decorative_winter:snowy_thin_branch",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:snowball",
+    "decorative_winter:thin_branch"
+  ],
+  "result": {
+    "id": "decorative_winter:snowy_thin_branch"
+  }
+}

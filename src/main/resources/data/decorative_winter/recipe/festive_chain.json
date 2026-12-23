@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#c:dyes/red",
+    "#c:dyes/green",
+    "decorative_blocks:chain"
+  ],
+  "result": {
+    "id": "decorative_winter:festive_chain"
+  }
+}

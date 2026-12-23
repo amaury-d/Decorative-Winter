@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "#decorative_blocks:braziers",
+      "required": false
+    },
+    {
+      "id": "decorative_blocks:bar_panel",
+      "required": false
+    },
+    {
+      "id": "decorative_winter:festive_chain",
+      "required": false
+    },
+    {
+      "id": "decorative_blocks:stone_pillar",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "decorative_winter:dry_grass_block",
+      "required": false
+    }
+  ]
+}

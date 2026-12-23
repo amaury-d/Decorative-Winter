@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "decorative_winter:dark_oak_branch_from_campfire_cooking"
+    ]
+  },
+  "criteria": {
+    "has_dark_oak_leaves": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:dark_oak_leaves"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "decorative_winter:dark_oak_branch_from_campfire_cooking"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_dark_oak_leaves",
+      "has_the_recipe"
+    ]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": "minecraft:birch_leaves",
+  "result": {
+    "id": "decorative_winter:birch_thin_branch"
+  },
+  "experience": 0.1,
+  "cookingtime": 100
+}

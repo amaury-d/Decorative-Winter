@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "#decorative_blocks:beams",
+      "required": false
+    },
+    {
+      "id": "#decorative_blocks:palisades",
+      "required": false
+    },
+    {
+      "id": "#decorative_blocks:seats",
+      "required": false
+    },
+    {
+      "id": "#decorative_blocks:supports",
+      "required": false
+    },
+    {
+      "id": "decorative_blocks:lattice",
+      "required": false
+    }
+  ]
+}

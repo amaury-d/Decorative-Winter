@@ -1,122 +1,55 @@
 plugins {
-//    id 'fabric-loom' version '0.10-SNAPSHOT' apply false
-//    id "com.matthewprenger.cursegradle" version "$cursegradle_version" apply false
-    id 'com.matyrobbrt.mc.registrationutils' version "$regVersion"
+    id 'net.fabricmc.fabric-loom' version "${loom_version}"
 }
 
-subprojects {
-    apply plugin: 'java'
+version = "${minecraft_version}-${mod_version}"
+group = 'lilypuree'
 
-    java.toolchain.languageVersion = JavaLanguageVersion.of(17)
-    java.withSourcesJar()
-    java.withJavadocJar()
+base {
+    archivesName = "${mod_id}-fabric"
+}
 
-    jar {
-        from(rootProject.file("LICENSE")) {
-            rename { "${it}_${mod_name}" }
-        }
-        manifest {
-            attributes([
-                    'Specification-Title'     : mod_name,
-                    'Specification-Vendor'    : mod_author,
-                    'Specification-Version'   : project.jar.archiveVersion,
-                    'Implementation-Title'    : project.name,
-                    'Implementation-Version'  : project.jar.archiveVersion,
-                    'Implementation-Vendor'   : mod_author,
-                    'Implementation-Timestamp': new Date().format("yyyy-MM-dd'T'HH:mm:ssZ"),
-                    'Timestamp'               : System.currentTimeMillis(),
-                    'Built-On-Java'           : "${System.getProperty('java.vm.version')} (${System.getProperty('java.vm.vendor')})",
-                    'Build-On-Minecraft'      : minecraft_version
-            ])
-        }
+fabricApi {
+    configureTests {
+        createSourceSet = true
+        modId = 'decorative_winter-test'
+        enableGameTests = false
+        enableClientGameTests = true
+        eula = true
     }
+}
 
-    sourcesJar {
-        from(rootProject.file("LICENSE")) {
-            rename { "${it}_${mod_name}" }
-        }
+repositories {
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
     }
+}
 
-    repositories {
-        mavenCentral()
-        mavenLocal()
-        maven {
-            name = 'Sponge / Mixin'
-            url = 'https://repo.spongepowered.org/repository/maven-public/'
-        }
-        maven {
-            name = 'BlameJared Maven (JEI / CrT / Bookshelf)'
-            url = 'https://maven.blamejared.com'
-        }
-        maven {
-            // location of a maven mirror for JEI files, as a fallback
-            name = "ModMaven"
-            url = "https://modmaven.dev"
-        }
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    implementation "net.fabricmc:fabric-loader:${loader_version}"
+    implementation "maven.modrinth:decorative-blocks-reborn:${decorative_blocks_version}"
+    implementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+}
+
+processResources {
+    def values = [version: project.version.toString()]
+    inputs.properties values
+    filesMatching('fabric.mod.json') {
+        expand values
     }
+}
 
-    tasks.withType(JavaCompile).configureEach {
-        it.options.encoding = 'UTF-8'
-        it.options.getRelease().set(17)
-    }
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-Xmaxerrs', '2000']
+}
 
-    processResources {
-        def expandProps = [
-                "version"                        : version,
-                "group"                          : project.group, //Else we target the task's group.
-                "minecraft_version"              : minecraft_version,
-                "minecraft_version_range"        : minecraft_version_range,
-                "forge_version"                  : forge_version,
-                "forge_loader_version_range"     : forge_loader_version_range,
-                "forge_version_range"            : forge_version_range,
-                "decorative_blocks_version"      : decorative_blocks_version,
-                "decorative_blocks_version_range": decorative_blocks_version_range,
-                "fabric_version"                 : fabric_version,
-                "fabric_loader_version"          : fabric_loader_version,
-                "mod_name"                       : mod_name,
-                "mod_author"                     : mod_author,
-                "mod_id"                         : mod_id,
-                "mod_license"                    : mod_license,
-                "mod_description"                : project.mod_description,
-        ]
+java {
+    withSourcesJar()
+}
 
-        filesMatching(['pack.mcmeta', 'fabric.mod.json', 'META-INF/mods.toml', '*.mixins.json']) {
-            expand expandProps
-        }
-        inputs.properties(expandProps)
-    }
-
-    // Disables Gradle's custom module metadata from being published to maven. The
-    // metadata includes mapped dependencies which are not reasonably consumable by
-    // other mod developers.
-    tasks.withType(GenerateModuleMetadata) {
-        enabled = false
-    }
-
-//    def isForge = project.name == 'Forge'
-//    if (project.name != 'Common') {
-//        apply plugin: 'com.matthewprenger.cursegradle'
-//        if (!isForge) apply plugin: 'fabric-loom'
-//        def changelogFile = rootProject.file('CHANGELOG.md').text
-//
-//        curseforge {
-//            apiKey = "$System.env.CURSEFORGEKEY"
-//            project {
-//                id = project.projectId
-//                releaseType = project.releaseType
-//                changelogType = 'markdown'
-//                changelog = changelogFile
-//                addGameVersion project.minecraft_version
-//                addGameVersion project.name
-//                mainArtifact(isForge ? jar : remapJar)
-//                relations {
-//                    requiredDependency 'decorative-blocks'
-//                }
-//            }
-//            options {
-//                debug = false
-//                forgeGradleIntegration = isForge
-//            }
-//        }
-//    }
+jar {
+    from('LICENSE')
 }

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "decorative_blocks:mangrove_palisade"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:snowball",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "decorative_winter:snowy_mangrove_palisade",
+            "state": {
+              "snowy": "true"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": "minecraft:jungle_leaves",
+  "result": {
+    "id": "decorative_winter:jungle_thin_branch"
+  },
+  "experience": 0.1,
+  "cookingtime": 100
+}

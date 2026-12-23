@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "decorative_winter",
+  "version": "${version}",
+  "name": "Decorative Winter",
+  "description": "Winter themed decoration blocks, along with winter/Christmas variants of Decorative Blocks blocks",
+  "authors": ["Lilypuree"],
+  "contact": {"sources": "https://github.com/lilypuree/Decorative-Winter"},
+  "license": "MIT",
+  "icon": "logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["lilypuree.decorative_winter.DecorativeWinter"],
+    "client": ["lilypuree.decorative_winter.DecorativeWinterClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "decorative_blocks": ">=8.0.1"
+  }
+}

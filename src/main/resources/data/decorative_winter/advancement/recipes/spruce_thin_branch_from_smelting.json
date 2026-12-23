@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "decorative_winter:spruce_thin_branch_from_smelting"
+    ]
+  },
+  "criteria": {
+    "has_spruce_leaves": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:spruce_leaves"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "decorative_winter:spruce_thin_branch_from_smelting"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_spruce_leaves",
+      "has_the_recipe"
+    ]
+  ]
+}

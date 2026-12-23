@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": "minecraft:oak_leaves",
+  "result": {
+    "id": "decorative_winter:oak_thin_branch"
+  },
+  "experience": 0.1,
+  "cookingtime": 100
+}

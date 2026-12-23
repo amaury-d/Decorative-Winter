@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "ingredient": "minecraft:fern",
+  "result": {
+    "id": "decorative_winter:dry_fern"
+  },
+  "experience": 0.1,
+  "cookingtime": 600
+}
